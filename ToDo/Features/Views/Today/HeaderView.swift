@@ -1,17 +1,17 @@
 import SwiftUI
 
 struct HeaderView: View {
-
+    
     let leadingViewText: String
     let isIcon: Bool
     let trailingViewText: String
-
+    
     init(leadingViewText: String, isIcon: Bool = false, trailingViewText: String = "") {
         self.leadingViewText = leadingViewText
         self.isIcon = isIcon
         self.trailingViewText = trailingViewText
     }
-
+    
     var body: some View {
         HStack {
             Text(leadingViewText)
@@ -20,7 +20,7 @@ struct HeaderView: View {
                 .foregroundStyle(AppColors.textPrimary)
             
             Spacer()
-
+            
             if isIcon {
                 Button {
                     

@@ -9,15 +9,15 @@ import SwiftUI
 
 struct ListView: View {
     @EnvironmentObject var viewModel: ItemViewModel
-
+    
     private var completedCount: Int {
         viewModel.listItems.filter(\.taskIsCompleted).count
     }
-
+    
     private var inProgressCount: Int {
         viewModel.listItems.count - completedCount
     }
-
+    
     private var filteredTasks: [ItemModel] {
         viewModel.listItems
             .filter { item in
@@ -25,16 +25,16 @@ struct ListView: View {
             }
             .sorted { $0.taskDueDate < $1.taskDueDate }
     }
-
+    
     var body: some View {
         List {
             Section {
                 HStack(spacing: 0) {
                     taskCount(value: completedCount, title: "Completed")
-
+                    
                     Divider()
                         .frame(height: 44)
-
+                    
                     taskCount(value: inProgressCount, title: "In progress")
                 }
                 .padding(.vertical, 12)
@@ -83,13 +83,13 @@ struct ListView: View {
         .background(AppColors.background)
         .navigationTitle("Completed Tasks")
     }
-
+    
     private func taskCount(value: Int, title: String) -> some View {
         VStack(spacing: 4) {
             Text("\(value)")
                 .font(.title2.bold())
                 .foregroundStyle(AppColors.textPrimary)
-
+            
             Text(title)
                 .font(.subheadline)
                 .foregroundStyle(AppColors.textSecondary)

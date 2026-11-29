@@ -1,17 +1,17 @@
 import SwiftUI
 
 struct ContentView: View {
-
+    
     private enum AppTab: Hashable {
         case today
         case upcoming
         case completed
         case add
     }
-
+    
     @EnvironmentObject private var viewModel: ItemViewModel
     @State private var selectedTab: AppTab = .today
-
+    
     var body: some View {
         TabView(selection: $selectedTab) {
             Tab("Today", systemImage: "house", value: .today) {

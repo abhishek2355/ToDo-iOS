@@ -53,7 +53,8 @@ final class ItemViewModel: ObservableObject {
                 Task { @MainActor in
                     self?.listItems = data
                 }
-            }, onError: {[weak self] error in
+            },
+            onError: { [weak self] error in
                 Task { @MainActor in
                     self?.errorMessage = error.localizedDescription
                 }

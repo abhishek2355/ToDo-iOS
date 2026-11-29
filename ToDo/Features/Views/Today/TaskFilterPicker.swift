@@ -4,14 +4,14 @@ enum TaskFilter: String, CaseIterable, Identifiable {
     case all = "All"
     case work = "Work"
     case personal = "Personal"
-
+    
     var id: String { rawValue }
 }
 
 struct TaskFilterPicker: View {
-
+    
     @Binding var selection: TaskFilter
-
+    
     var body: some View {
         HStack(alignment: .center) {
             ForEach(TaskFilter.allCases) { filter in
@@ -25,7 +25,9 @@ struct TaskFilterPicker: View {
                     } label: {
                         Text(filter.rawValue)
                             .font(.system(size: 16, weight: selection == filter ? .semibold : .light))
-                            .foregroundStyle(selection == filter ? AppColors.textPrimary : AppColors.textSecondary)
+                            .foregroundStyle(
+                                selection == filter ? AppColors.textPrimary : AppColors.textSecondary
+                            )
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 7)
                             .background {

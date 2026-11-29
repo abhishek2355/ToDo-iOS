@@ -67,6 +67,6 @@ final class TaskService {
     func setTaskCompleted(taskID: String, userID: String, isCompleted: Bool) async throws {
         try await taskCollection(for: userID)
             .document(taskID)
-            .updateData(["taskIsCompleted" : isCompleted])
+            .updateData(["taskIsCompleted": isCompleted])
     }
 }

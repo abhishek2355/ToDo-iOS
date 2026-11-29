@@ -1,5 +1,5 @@
-import Foundation
 import FirebaseFirestore
+import Foundation
 
 enum ListPicker: String, CaseIterable, Identifiable {
     case work = "Work"
@@ -19,7 +19,7 @@ enum TaskPriority: String, CaseIterable, Identifiable {
 
 enum ItemModelError: LocalizedError {
     case invalidData(String)
-    
+
     var errorDescription: String? {
         switch self {
         case .invalidData(let field):
@@ -44,7 +44,7 @@ struct ItemModel: Identifiable {
             "taskDueDate": Timestamp(date: taskDueDate),
             "taskList": taskList.rawValue,
             "taskPriority": taskPriority.rawValue,
-            "taskIsCompleted": taskIsCompleted
+            "taskIsCompleted": taskIsCompleted,
         ]
     }
 
@@ -61,7 +61,7 @@ struct ItemModel: Identifiable {
         else {
             throw ItemModelError.invalidData("required fields")
         }
-        
+
         return ItemModel(
             id: id,
             taskTitle: title,
@@ -72,6 +72,4 @@ struct ItemModel: Identifiable {
             taskIsCompleted: isCompleted
         )
     }
-    
-
 }

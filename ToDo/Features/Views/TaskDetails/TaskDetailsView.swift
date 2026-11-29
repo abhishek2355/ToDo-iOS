@@ -4,21 +4,21 @@ struct AdditionalDetails: Identifiable {
     let iconName: String
     let itemName: String
     let value: String
-
+    
     var id: String { itemName }
 }
 
 struct TaskDetailsView: View {
     @EnvironmentObject var viewModel: ItemViewModel
     let task: ItemModel
-
+    
     @State private var isCompleted: Bool
-
+    
     init(task: ItemModel) {
         self.task = task
         _isCompleted = State(initialValue: task.taskIsCompleted)
     }
-
+    
     private var additionalDetails: [AdditionalDetails] {
         [
             AdditionalDetails(
@@ -42,10 +42,10 @@ struct TaskDetailsView: View {
                 iconName: "checkmark.circle",
                 itemName: "Status",
                 value: isCompleted ? "Completed" : "In progress"
-            )
+            ),
         ]
     }
-
+    
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
@@ -55,39 +55,39 @@ struct TaskDetailsView: View {
                     .padding(.horizontal, 12)
                     .padding(.vertical, 8)
                     .background(AppColors.controlTrack, in: Capsule())
-
+                
                 VStack(alignment: .leading, spacing: 10) {
                     Text(task.taskTitle)
                         .font(.largeTitle.bold())
                         .foregroundStyle(AppColors.textPrimary)
-
+                    
                     Text(task.taskDescription)
                         .font(.body)
                         .foregroundStyle(AppColors.textSecondary)
                 }
-
+                
                 VStack(alignment: .leading, spacing: 4) {
                     Text("Additional details")
                         .font(.title3.bold())
                         .foregroundStyle(AppColors.textPrimary)
                         .padding(.bottom, 8)
-
+                    
                     ForEach(additionalDetails) { detail in
                         HStack(spacing: 12) {
                             Image(systemName: detail.iconName)
                                 .frame(width: 22)
                                 .foregroundStyle(AppColors.textSecondary)
-
+                            
                             Text(detail.itemName)
                                 .foregroundStyle(AppColors.textPrimary)
-
+                            
                             Spacer()
-
+                            
                             Text(detail.value)
                                 .foregroundStyle(AppColors.textSecondary)
                         }
                         .padding(.vertical, 12)
-
+                        
                         if detail.id != additionalDetails.last?.id {
                             Divider()
                         }
@@ -115,9 +115,10 @@ struct TaskDetailsView: View {
                 }
             } label: {
                 HStack(spacing: 8) {
-                    Image(systemName: isCompleted
-                          ? "checkmark.circle.fill"
-                          : "checkmark.circle")
+                    Image(
+                        systemName: isCompleted
+                        ? "checkmark.circle.fill"
+                        : "checkmark.circle")
                     Text(isCompleted ? "Completed" : "Mark Complete")
                 }
                 .font(.headline)
