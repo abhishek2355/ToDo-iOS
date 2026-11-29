@@ -43,91 +43,22 @@
       "package-product-members": [
         {
           "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAILogic",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAnalytics",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAnalyticsCore",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAnalyticsIdentitySupport",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
           "product-name": "FirebaseAppCheck",
           "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAppDistribution-Beta",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
+        },
+        {
           "package": "firebase-ios-sdk",
           "product-name": "FirebaseAuth",
           "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseAuthCombine-Community",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
+        },
+        {
           "package": "firebase-ios-sdk",
           "product-name": "FirebaseCore",
           "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseCrashlytics",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseDatabase",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
+        },
+        {
           "package": "firebase-ios-sdk",
           "product-name": "FirebaseFirestore",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseFirestoreCombine-Community",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseFunctions",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseFunctionsCombine-Community",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseInAppMessaging-Beta",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseInstallations",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseMessaging",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebasePerformance",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseRemoteConfig",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseStorage",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
-          "package": "firebase-ios-sdk",
-          "product-name": "FirebaseStorageCombine-Community",
           "build-phase": { "build-phase": "frameworks" },
         },
       ],
